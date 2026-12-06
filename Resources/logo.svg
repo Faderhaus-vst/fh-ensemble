@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#b06cff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Ensemble: viele Stimmen nebeneinander, leicht versetzt -->
+    <path d="M68 104 V152"/>
+    <path d="M98 84 V140"/>
+    <path d="M128 112 V172"/>
+    <path d="M158 92 V148"/>
+    <path d="M188 108 V156"/>
+  </g>
+</svg>
